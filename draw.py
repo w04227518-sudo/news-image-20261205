@@ -78,44 +78,52 @@ BIG = [
      "The first US military execution in more than 60 years \u2014 since 1961.",
      "AFP \u00b7 WSJ \u00b7 AP", "OFFICIAL", "FIRST IN 65 YRS"),
     ("UKRAINE \u00b7 WAR & ENERGY",
-     "Strikes kill 4; Kaniv dam hit as power cuts bite",
-     "Russian strikes hit Kyiv and Kharkiv; the Kaniv hydro plant was damaged and six regions lost power. A truce lets crews fix Zaporizhzhia's 330 kV line.",
-     "The grid was hit 40+ times in December's first three days; repairs now need a truce.",
-     "Shelter \u00b7 Interfax-Ukraine", "CONFIRMED", "6 REGIONS OUT"),
+     "Russian attacks kill 12 across Ukraine",
+     "123 drones and 25 cruise missiles overnight; Kaniv dam hit, six regions lose power. Deaths in Kyiv, Kaniv, Zaporizhzhia, Balabyne, Rivne, Izium.",
+     "Zelenskyy says Ukraine needs Patriot missiles.",
+     "5 Dec \u00b7 Al Jazeera \u00b7 Reuters", "CONFIRMED", "12 KILLED"),
 ]
 SMALL = [
-    ("SAUDI ARABIA \u00b7 DEFENCE",
-     "Houthi missile downed over Riyadh",
-     "Coalition downed a missile bound for the capital \u2014 the third night in a row.",
-     "Reuters \u00b7 Al Jazeera", "CONFIRMED", "3RD NIGHT"),
     ("PAKISTAN \u00b7 BALOCHISTAN",
-     "Militants storm Reko Diq mine",
-     "Gunmen killed 8 and seized about two dozen hostages at the copper-gold camp.",
-     "Reuters \u00b7 The Hindu", "CONFIRMED", "HOSTAGES"),
-    ("CHINA \u00b7 FUJIAN",
-     "26 die in Fujian tunnel truck fire",
-     "A truck caught fire in the Jikeng Tunnel, trapping victims behind it.",
-     "Reuters \u00b7 CCTV", "CONFIRMED", "26 DEAD"),
+     "Siege ends: 8 hostages, 7 gunmen dead",
+     "Troops ended the BLF raid; 1,000+ workers safe.",
+     "AP \u00b7 BBC", "CONFIRMED", "SIEGE ENDS"),
+    ("GAZA \u00b7 HUMANITARIAN",
+     "Storms flood 12 Gaza camps; WHO warns",
+     "Rain swamped 12 camps, hitting 4,000+ people.",
+     "Al Jazeera \u00b7 WHO", "REPORTED", "12 CAMPS"),
     ("INDIA \u00b7 AVIATION",
      "SpiceJet halts flights for six days",
-     "Cash-strapped carrier suspends all commercial flights 5\u201310 Dec.",
+     "Cash-strapped carrier suspends flights 5\u201310 Dec.",
      "Reuters \u00b7 PTI", "OFFICIAL", "6-DAY HALT"),
-    ("WORLD \u00b7 MARKETS",
-     "Bitcoin crashes below $42,000",
-     "First below $42,000 in three years; down ~22% in a day.",
-     "CNBC Awaaz", "CONFIRMED", "BTC CRASH"),
     ("QATAR \u00b7 DIPLOMACY",
      "24th Doha Forum opens on \u2018Global Trust\u2019",
-     "Guterres, Banga and Gulf leaders open two days of talks.",
+     "Guterres, Banga and Gulf leaders open talks.",
      "QNA \u00b7 Euronews", "OFFICIAL", "24TH DOHA"),
     ("VENEZUELA \u00b7 POLITICS",
      "Gonz\u00e1lez & Machado rally at Coromoto",
-     "Days after returning from exile, Gonz\u00e1lez joins Machado at Coromoto.",
+     "Gonz\u00e1lez joins Machado at Coromoto after exile.",
      "El Pa\u00eds \u00b7 RTVE", "TODAY", "GUANARE"),
     ("AUSTRALIA \u00b7 WEATHER",
      "Heatwave keeps bushfire risk high",
-     "Total fire bans in Victoria's Mallee and Wimmera as the south-east bakes.",
+     "Fire bans in Victoria as the south-east bakes.",
      "Reuters \u00b7 Straits Times", "CONFIRMED", "FIRE BAN"),
+    ("ENGLAND \u00b7 SPORT",
+     "Chelsea beat 10-man Liverpool 3-0",
+     "Caicedo, Emegha, Estevao score; Barcola sent off.",
+     "Al Jazeera \u00b7 Reuters", "CONFIRMED", "3-0"),
+    ("GREECE \u00b7 CYBER",
+     "Cyber-attack takes Greek tax portal offline",
+     "myAADE down nearly three hours after an attack.",
+     "BBC \u00b7 Arab News", "REPORTED", "3 HOURS"),
+    ("IRAN \u00b7 GULF WAR",
+     "Iran says 5 tankers exploded at sea",
+     "IRGC says five tankers caught fire; unverified.",
+     "IRGC \u00b7 AP", "CLAIM", "5 TANKERS"),
+    ("NAURU \u00b7 HEALTH",
+     "Nauru orders HIV tests for travellers via Fiji",
+     "Fiji arrivals need a test or test in 48 hours.",
+     "AFP \u00b7 WHO", "CONFIRMED", "HIV TEST"),
 ]
 # (tag, text, source) — 18 more, all dated 5 Dec 2026
 ALSO = [
@@ -128,23 +136,23 @@ ALSO = [
     ("JAPAN \u00b7 JUDO", "Tokyo Grand Slam: Japan takes 4 golds", "KYODO"),
     ("US \u00b7 POLITICS", "Trump names Waltz press secretary", "NPR"),
     ("US \u00b7 TECH", "OpenAI, Anthropic calm encryption fears", "AXIOS"),
-    ("GAZA \u00b7 HEALTH", "Floods swamp Gaza tent camps", "AL JAZEERA"),
     ("US \u00b7 CFB", "SEC title game: Georgia-Texas", "CBS"),
     ("US \u00b7 ICE", "ICE officer shoots man in San Antonio", "AXIOS"),
     ("SYRIA \u00b7 DIPLOMACY", "Al-Sharaa: 3m returnees, 2m homes", "MADAR"),
     ("UN \u00b7 DIPLOMACY", "Guterres urges UNSC reform", "SANA"),
-    ("UK \u00b7 EPL", "Chelsea host Liverpool (12:30 GMT)", "CHELSEA FC"),
     ("EUROPE \u00b7 FOOTBALL", "England reach 2027 Women's World Cup", "ENGLAND"),
-    ("UN \u00b7 SOIL", "World Soil Day marked worldwide", "FAO"),
     ("IRAN \u00b7 WAR", "Tehran: war with US \u2018volatile\u2019", "AP"),
+    ("CHINA \u00b7 FUJIAN", "26 die in Fujian tunnel truck fire", "CCTV"),
+    ("WORLD \u00b7 MARKETS", "Bitcoin crashes below $42,000", "CNBC AWAAZ"),
+    ("SAUDI ARABIA \u00b7 DEFENCE", "Houthi missile downed over Riyadh", "REUTERS"),
 ]
 NUMBERS = [
+    ("12", "killed in Russian\nattacks on Ukraine"),
+    ("8", "hostages killed\nat Reko Diq mine"),
     ("1.1M+", "Gambia voters,\npresidential poll"),
-    ("26", "dead in Fujian\ntunnel truck fire"),
+    ("5", "tankers Iran\nsays exploded"),
+    ("3-0", "Chelsea over\n10-man Liverpool"),
     ("65 yrs", "since last US\nmilitary execution"),
-    ("6 days", "SpiceJet flight\nsuspension"),
-    ("$42,000", "Bitcoin low,\nfirst below in 3 yrs"),
-    ("8", "killed in Reko Diq\nmine attack"),
 ]
 TIMELINE = [
     ("08:00", "Gambia polls open"),
@@ -354,8 +362,83 @@ def scene_heat(dr, x, y, w, h):
     dr.rectangle([tx + 4, y + 26, tx + 8, y + h - 14], fill=(178, 34, 34))
 
 
-SCENES = [scene_gambia, scene_forthood, scene_ukraine, scene_riyadh, scene_mine,
-          scene_tunnel, scene_plane, scene_bitcoin, scene_doha, scene_rally, scene_heat]
+def scene_gaza(dr, x, y, w, h):
+    dr.rectangle([x, y, x + w, y + h], fill=(170, 196, 222))
+    # rain streaks
+    for rx in range(x + 8, x + w - 4, 16):
+        dr.line([(rx, y + 4), (rx - 4, y + 16)], fill=(120, 150, 190), width=2)
+        dr.line([(rx + 6, y + 20), (rx + 2, y + 32)], fill=(120, 150, 190), width=2)
+    # flooded tents: triangles in standing water
+    dr.rectangle([x, y + h - 18, x + w, y + h], fill=(90, 120, 160))
+    for tx in [x + 14, x + 66, x + 118, x + 168]:
+        dr.polygon([(tx, y + h - 18), (tx + 22, y + 34), (tx + 44, y + h - 18)], fill=(232, 222, 198))
+        dr.polygon([(tx + 22, y + 34), (tx + 26, y + 40), (tx + 18, y + 40)], fill=(200, 180, 140))
+    # ripple lines
+    for ry in [y + h - 10, y + h - 5]:
+        dr.line([(x + 10, ry), (x + w - 10, ry)], fill=(200, 220, 240), width=1)
+
+
+def scene_chelsea(dr, x, y, w, h):
+    dr.rectangle([x, y, x + w, y + h], fill=(30, 90, 50))
+    # pitch stripes
+    for i in range(6):
+        if i % 2 == 0:
+            dr.rectangle([x + i * w // 6, y, x + (i + 1) * w // 6, y + h], fill=(38, 105, 60))
+    # goal + ball
+    dr.rectangle([x + 14, y + 12, x + 60, y + 12], fill=(255, 255, 255))
+    dr.rectangle([x + 14, y + 12, x + 14, y + 36], fill=(255, 255, 255))
+    dr.rectangle([x + 60, y + 12, x + 60, y + 36], fill=(255, 255, 255))
+    dr.ellipse([x + w - 52, y + h - 34, x + w - 32, y + h - 14], fill=(255, 255, 255), outline=INK, width=1)
+    # scoreboard "3-0"
+    dr.rectangle([x + w // 2 - 34, y + 6, x + w // 2 + 34, y + 26], fill=(16, 24, 40))
+    text(dr, (x + w // 2, y + 16), "3-0", SANS_B(14), (255, 255, 255), anchor="mm")
+
+
+def scene_greek(dr, x, y, w, h):
+    dr.rectangle([x, y, x + w, y + h], fill=(24, 32, 52))
+    # monitor / terminal
+    dr.rectangle([x + 30, y + 10, x + w - 30, y + h - 16], fill=(10, 16, 28), outline=(120, 140, 170), width=2)
+    dr.line([(x + 44, y + 20), (x + w - 44, y + 20)], fill=(80, 200, 120), width=2)
+    dr.line([(x + 44, y + 28), (x + w - 70, y + 28)], fill=(80, 200, 120), width=2)
+    dr.line([(x + 44, y + 36), (x + w - 90, y + 36)], fill=(80, 200, 120), width=2)
+    # red warning triangle
+    cx, cy = x + w // 2, y + h - 26
+    dr.polygon([(cx, cy - 10), (cx + 12, cy + 8), (cx - 12, cy + 8)], fill=(232, 60, 60))
+    text(dr, (cx, cy + 1), "!", SANS_B(11), (255, 255, 255), anchor="mm")
+
+
+def scene_iran(dr, x, y, w, h):
+    dr.rectangle([x, y, x + w, y + h], fill=(40, 60, 90))
+    # sea
+    dr.rectangle([x, y + h - 22, x + w, y + h], fill=(24, 44, 70))
+    # tanker silhouettes
+    for tx, tw in [(x + 12, 70), (x + 96, 60), (x + 164, 54)]:
+        dr.rectangle([tx, y + h - 34, tx + tw, y + h - 22], fill=(30, 30, 36))
+        dr.rectangle([tx + tw - 18, y + h - 44, tx + tw - 8, y + h - 34], fill=(30, 30, 36))
+    # flames + smoke
+    for fx, fy in [(x + 40, y + 12), (x + 120, y + 8), (x + 185, y + 14)]:
+        dr.polygon([(fx - 10, fy + 18), (fx - 2, fy), (fx + 4, fy + 10), (fx + 10, fy + 18)], fill=(232, 110, 30))
+        dr.ellipse([fx - 6, fy - 10, fx + 8, fy + 2], fill=(90, 90, 100))
+
+
+def scene_nauru(dr, x, y, w, h):
+    dr.rectangle([x, y, x + w, y + h], fill=(150, 200, 220))
+    # island: sand strip + palm
+    dr.ellipse([x + 20, y + h - 22, x + w - 20, y + h + 6], fill=(232, 214, 160))
+    dr.rectangle([x + 60, y + 22, x + 64, y + h - 20], fill=(120, 90, 60))
+    for a, l in [(200, 26), (250, 24), (290, 26), (340, 24)]:
+        ex = x + 62 + l * math.cos(math.radians(a))
+        ey = y + 24 + l * math.sin(math.radians(a)) * 0.5
+        dr.line([(x + 62, y + 24), (ex, ey)], fill=(0, 122, 61), width=3)
+    # test tube
+    tx = x + w - 44
+    dr.rectangle([tx, y + 14, tx + 14, y + h - 26], fill=(255, 255, 255), outline=INK, width=1)
+    dr.rectangle([tx + 2, y + h - 36, tx + 12, y + h - 28], fill=(178, 34, 34))
+
+
+SCENES = [scene_gambia, scene_forthood, scene_ukraine, scene_mine, scene_gaza,
+          scene_plane, scene_doha, scene_rally, scene_heat, scene_chelsea,
+          scene_greek, scene_iran, scene_nauru]
 
 # ------------------------------------------------------------------- layout
 M = 16
@@ -438,7 +521,7 @@ def draw_big_card(x, y, w, h, idx, data):
         yy += 12
     # footer
     text(d, (x + 10, y + h - 20), sources, SANS(9.5), GREY)
-    bg = {"CONFIRMED": GREEN, "OFFICIAL": NAVY2, "TODAY": (110, 60, 140)}[status]
+    bg = {"CONFIRMED": GREEN, "OFFICIAL": NAVY2, "TODAY": (110, 60, 140), "REPORTED": (170, 120, 20), "CLAIM": (110, 110, 110)}[status]
     fw = d.textlength(status, font=SANS_B(10)) + 14
     rrect(d, [x + w - fw - 10, y + h - 22, x + w - 10, y + h - 5], 8, fill=bg)
     text(d, (x + w - fw - 10 + 7, y + h - 19), status, SANS_B(10), (255, 255, 255))
@@ -458,15 +541,15 @@ def draw_small_card(x, y, w, h, idx, data):
     cy = y + 58
     text(d, (x + 8, cy), kicker, SANS_B(9.5), RED)
     cy += 13
-    for line in wrap(d, headline, SERIF(14), w - 16):
-        text(d, (x + 8, cy), line, SERIF(14), INK)
-        cy += 16
+    for line in wrap(d, headline, SERIF(13), w - 16):
+        text(d, (x + 8, cy), line, SERIF(13), INK)
+        cy += 15
     cy += 1
     for line in wrap(d, body, SANS(10), w - 16):
         text(d, (x + 8, cy), line, SANS(10), (45, 45, 45))
         cy += 12
     text(d, (x + 8, y + h - 16), sources, SANS(8.5), GREY)
-    bg = {"CONFIRMED": GREEN, "OFFICIAL": NAVY2, "TODAY": (110, 60, 140)}[status]
+    bg = {"CONFIRMED": GREEN, "OFFICIAL": NAVY2, "TODAY": (110, 60, 140), "REPORTED": (170, 120, 20), "CLAIM": (110, 110, 110)}[status]
     fw = d.textlength(status, font=SANS_B(9)) + 12
     rrect(d, [x + w - fw - 8, y + h - 18, x + w - 8, y + h - 4], 7, fill=bg)
     text(d, (x + w - fw - 8 + 6, y + h - 15), status, SANS_B(9), (255, 255, 255))
@@ -491,14 +574,15 @@ CONTINENTS = [
     # Australia
     [(113, -22), (125, -15), (135, -12), (145, -15), (150, -22), (150, -30), (145, -38), (135, -35), (125, -32), (115, -32)],
 ]
-PINS = [(-16, 13), (-97.7, 31.1), (32, 49), (46.7, 24.6), (62, 29), (118, 26),
-        (77, 28), (-74, 40), (51.5, 25.3), (-69.5, 9.5), (151, -33.8)]
+PINS = [(-16, 13), (-97.7, 31.1), (32, 49), (62, 29), (34.5, 31.5), (77, 28),
+        (51.5, 25.3), (-69.5, 9.5), (151, -33.8), (-0.13, 51.5), (23.7, 37.98),
+        (56.5, 26.5), (166.9, -0.52)]
 
 
 def draw_map_panel(x, y, w, h):
     rrect(d, [x, y, x + w, y + h], 4, fill=CARD_BG, outline=LINE, width=1)
     text(d, (x + 10, y + 8), "WHERE IT HAPPENED", SANS_B(11), RED)
-    text(d, (x + w - 10, y + 9), "PINS 1\u201311", SANS_B(9), GREY, anchor="ra")
+    text(d, (x + w - 10, y + 9), "PINS 1\u201313", SANS_B(9), GREY, anchor="ra")
     mx0, my0, mx1, my1 = x + 8, y + 28, x + w - 8, y + h - 10
 
     def proj(lon, lat):
@@ -512,7 +596,7 @@ def draw_map_panel(x, y, w, h):
         px, py = proj(lon, lat)
         d.ellipse([px - 8, py - 8, px + 8, py + 8], fill=RED, outline=(255, 255, 255), width=1)
         text(d, (px, py), str(i + 1), SANS_B(8), (255, 255, 255), anchor="mm")
-    text(d, (x + 10, y + h - 12), "All 6 inhabited continents \u2014 pins match stories 1\u201311",
+    text(d, (x + 10, y + h - 12), "All 6 inhabited continents \u2014 pins match stories 1\u201313",
          SANS(8.5), GREY)
 
 
@@ -563,12 +647,12 @@ big_w = (CW - 16) // 3
 for i, data in enumerate(BIG):
     draw_big_card(M + i * (big_w + 8), big_y, big_w, 258, i, data)
 small_y1 = big_y + 258 + 8
-small_w = (CW - 24) // 4
-for j in range(4):
+small_w = (CW - 32) // 5
+for j in range(5):
     draw_small_card(M + j * (small_w + 8), small_y1, small_w, 148, 3 + j, SMALL[j])
 small_y2 = small_y1 + 148 + 8
-for j in range(4):
-    draw_small_card(M + j * (small_w + 8), small_y2, small_w, 148, 7 + j, SMALL[4 + j])
+for j in range(5):
+    draw_small_card(M + j * (small_w + 8), small_y2, small_w, 148, 8 + j, SMALL[5 + j])
 bot_y = small_y2 + 148 + 8
 draw_map_panel(M, bot_y, 302, 150)
 draw_also_panel(M + 310, bot_y, 682, 150)
