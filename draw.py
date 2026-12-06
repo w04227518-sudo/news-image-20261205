@@ -67,21 +67,21 @@ def pill(draw, x, y, label, bg, fg=(255, 255, 255)):
 # ---------------------------------------------------------------- story data
 # (kicker, headline, body, why, sources, status, scene_tag)
 BIG = [
-    ("THE GAMBIA \u00b7 ELECTION",
-     "Gambians vote as Barrow seeks a third term",
-     "More than 1.1m voters cast ballots at 1,700+ stations from 08:00\u201317:00 GMT; results are due on Sunday night.",
-     "Barrow seeks a third term; the cost of living, power cuts and graft top voters' concerns.",
-     "Al Jazeera \u00b7 DW \u00b7 AFP", "TODAY", "1.1M+ VOTERS"),
-    ("UNITED STATES \u00b7 JUSTICE",
-     "Fort Hood shooter executed by firing squad",
-     "Ex-Maj. Nidal Hasan, who killed 13 in the 2009 attack, was executed on Saturday after the Supreme Court denied a final stay.",
-     "The first US military execution in more than 60 years \u2014 since 1961.",
-     "AFP \u00b7 WSJ \u00b7 AP", "OFFICIAL", "FIRST IN 65 YRS"),
     ("UKRAINE \u00b7 WAR & ENERGY",
      "Russian attacks kill 12 across Ukraine",
      "123 drones and 25 cruise missiles overnight; Kaniv dam hit, six regions lose power. Deaths in Kyiv, Kaniv, Zaporizhzhia, Balabyne, Rivne, Izium.",
      "Zelenskyy says Ukraine needs Patriot missiles.",
      "5 Dec \u00b7 Al Jazeera \u00b7 Reuters", "CONFIRMED", "12 KILLED"),
+    ("UNITED STATES \u00b7 JUSTICE",
+     "Fort Hood shooter executed by firing squad",
+     "Ex-Maj. Nidal Hasan, who killed 13 in the 2009 attack, was executed on Saturday after the Supreme Court denied a final stay.",
+     "The first US military execution in more than 60 years \u2014 since 1961.",
+     "AFP \u00b7 WSJ \u00b7 AP", "OFFICIAL", "FIRST IN 65 YRS"),
+    ("THE GAMBIA \u00b7 ELECTION",
+     "Gambians vote as Barrow seeks a third term",
+     "More than 1.1m voters cast ballots at 1,700+ stations from 08:00\u201317:00 GMT; results are due on Sunday night.",
+     "Barrow seeks a third term; the cost of living, power cuts and graft top voters' concerns.",
+     "Al Jazeera \u00b7 DW \u00b7 AFP", "TODAY", "1.1M+ VOTERS"),
 ]
 SMALL = [
     ("PAKISTAN \u00b7 BALOCHISTAN",
@@ -104,54 +104,54 @@ SMALL = [
      "Gonz\u00e1lez & Machado rally at Coromoto",
      "Gonz\u00e1lez joins Machado at Coromoto after exile.",
      "El Pa\u00eds \u00b7 RTVE", "TODAY", "GUANARE"),
-    ("AUSTRALIA \u00b7 WEATHER",
-     "Heatwave keeps bushfire risk high",
-     "Fire bans in Victoria as the south-east bakes.",
-     "Reuters \u00b7 Straits Times", "CONFIRMED", "FIRE BAN"),
+    ("NIGERIA \u00b7 VIOLENCE",
+     "Armed men kill at least 30 in Plateau villages",
+     "Raids on farming villages; thousands flee.",
+     "Al Jazeera \u00b7 AFP", "REPORTED", "30+ KILLED"),
     ("ENGLAND \u00b7 SPORT",
      "Chelsea beat 10-man Liverpool 3-0",
      "Caicedo, Emegha, Estevao score; Barcola sent off.",
      "Al Jazeera \u00b7 Reuters", "CONFIRMED", "3-0"),
-    ("GREECE \u00b7 CYBER",
-     "Cyber-attack takes Greek tax portal offline",
-     "myAADE down nearly three hours after an attack.",
-     "BBC \u00b7 Arab News", "REPORTED", "3 HOURS"),
+    ("UAE \u00b7 FORMULA 1",
+     "Hadjar takes first F1 pole in Abu Dhabi",
+     "Red Bull's Hadjar beats Antonelli by a tenth in Q3.",
+     "F1 \u00b7 Reuters", "CONFIRMED", "MAIDEN POLE"),
     ("IRAN \u00b7 GULF WAR",
      "Iran says 5 tankers exploded at sea",
      "IRGC says five tankers caught fire; unverified.",
      "IRGC \u00b7 AP", "CLAIM", "5 TANKERS"),
-    ("NAURU \u00b7 HEALTH",
-     "Nauru orders HIV tests for travellers via Fiji",
-     "Fiji arrivals need a test or test in 48 hours.",
-     "AFP \u00b7 WHO", "CONFIRMED", "HIV TEST"),
+    ("SAUDI ARABIA \u00b7 DEFENCE",
+     "Houthis target Riyadh a third night",
+     "Coalition downed a missile and a drone bound for Riyadh.",
+     "Reuters \u00b7 Al Jazeera", "CONFIRMED", "3RD NIGHT"),
 ]
 # (tag, text, source) — 18 more, all dated 5 Dec 2026
 ALSO = [
     ("BOLIVIA \u00b7 UNREST", "Diesel-subsidy strike hits day six", "EL DEBER"),
     ("ITALY \u00b7 EUROPE", "Meloni keynotes Atreju rally in Rome", "AGI"),
     ("CHINA \u00b7 SPACE", "Tianwen-2 samples asteroid Kamo'oalewa", "SPACENEWS"),
-    ("UAE \u00b7 F1", "Hadjar takes maiden Abu Dhabi GP pole", "F1"),
     ("INDIA \u00b7 SEC", "Modi at 61st DGP-IGP summit, Tirupati", "THE HINDU"),
     ("US \u00b7 NBA", "NBA Cup QFs: Spurs, Hawks advance", "NBA"),
-    ("JAPAN \u00b7 JUDO", "Tokyo Grand Slam: Japan takes 4 golds", "KYODO"),
     ("US \u00b7 POLITICS", "Trump names Waltz press secretary", "NPR"),
     ("US \u00b7 TECH", "OpenAI, Anthropic calm encryption fears", "AXIOS"),
-    ("US \u00b7 CFB", "SEC title game: Georgia-Texas", "CBS"),
     ("US \u00b7 ICE", "ICE officer shoots man in San Antonio", "AXIOS"),
     ("SYRIA \u00b7 DIPLOMACY", "Al-Sharaa: 3m returnees, 2m homes", "MADAR"),
     ("UN \u00b7 DIPLOMACY", "Guterres urges UNSC reform", "SANA"),
-    ("EUROPE \u00b7 FOOTBALL", "England reach 2027 Women's World Cup", "ENGLAND"),
     ("IRAN \u00b7 WAR", "Tehran: war with US \u2018volatile\u2019", "AP"),
     ("CHINA \u00b7 FUJIAN", "26 die in Fujian tunnel truck fire", "CCTV"),
     ("WORLD \u00b7 MARKETS", "Bitcoin crashes below $42,000", "CNBC AWAAZ"),
-    ("SAUDI ARABIA \u00b7 DEFENCE", "Houthi missile downed over Riyadh", "REUTERS"),
+    ("AUSTRALIA \u00b7 WEATHER", "Heatwave keeps bushfire risk high", "REUTERS"),
+    ("GREECE \u00b7 CYBER", "Cyber-attack takes tax portal offline", "BBC"),
+    ("NAURU \u00b7 HEALTH", "Nauru orders HIV tests via Fiji", "AFP"),
+    ("UGANDA \u00b7 CRASH", "Bus-taxi crash kills 10 in Kassanda", "MONITOR"),
+    ("AFGHANISTAN \u00b7 DISASTER", "Landslide kills 3 in Kunar", "XINHUA"),
 ]
 NUMBERS = [
     ("12", "killed in Russian\nattacks on Ukraine"),
+    ("30+", "killed in Nigeria\nPlateau attacks"),
     ("8", "hostages killed\nat Reko Diq mine"),
     ("1.1M+", "Gambia voters,\npresidential poll"),
     ("5", "tankers Iran\nsays exploded"),
-    ("3-0", "Chelsea over\n10-man Liverpool"),
     ("65 yrs", "since last US\nmilitary execution"),
 ]
 TIMELINE = [
@@ -436,9 +436,47 @@ def scene_nauru(dr, x, y, w, h):
     dr.rectangle([tx + 2, y + h - 36, tx + 12, y + h - 28], fill=(178, 34, 34))
 
 
-SCENES = [scene_gambia, scene_forthood, scene_ukraine, scene_mine, scene_gaza,
-          scene_plane, scene_doha, scene_rally, scene_heat, scene_chelsea,
-          scene_greek, scene_iran, scene_nauru]
+def scene_nigeria(dr, x, y, w, h):
+    dr.rectangle([x, y, x + w, y + h], fill=(200, 170, 120))
+    # dry savanna + village huts
+    dr.polygon([(x, y + h), (x + 60, y + h - 18), (x + 120, y + h)], fill=(170, 140, 90))
+    dr.polygon([(x + 100, y + h), (x + 170, y + h - 14), (x + w, y + h)], fill=(150, 122, 78))
+    for hx in [x + 24, x + 96, x + 160]:
+        dr.polygon([(hx, y + h - 16), (hx + 20, y + h - 38), (hx + 40, y + h - 16)], fill=(120, 85, 50))
+        dr.rectangle([hx + 6, y + h - 16, hx + 34, y + h - 6], fill=(140, 100, 60))
+    # sun + smoke column
+    dr.ellipse([x + w - 40, y + 8, x + w - 16, y + 32], fill=(240, 120, 30))
+    dr.ellipse([x + 30, y + 10, x + 44, y + 24], fill=(90, 90, 100))
+    dr.ellipse([x + 34, y + 4, x + 52, y + 20], fill=(110, 110, 118))
+
+
+def scene_f1(dr, x, y, w, h):
+    dr.rectangle([x, y, x + w, y + h], fill=(20, 24, 48))
+    # night circuit: track curve + floodlights
+    dr.arc([x - 30, y + h - 40, x + w + 30, y + h + 60], 180, 360, fill=(255, 255, 255), width=3)
+    dr.arc([x + 20, y + h - 20, x + w - 20, y + h + 40], 180, 360, fill=(255, 220, 60), width=2)
+    # floodlight poles
+    for fx in [x + 24, x + w // 2, x + w - 24]:
+        dr.rectangle([fx, y + 8, fx + 3, y + 30], fill=(180, 180, 190))
+        dr.ellipse([fx - 4, y + 4, fx + 7, y + 14], fill=(255, 240, 160))
+    # race car silhouette
+    cx, cy = x + w // 2 - 40, y + h - 34
+    dr.rectangle([cx, cy, cx + 80, cy + 10], fill=(220, 40, 40))
+    dr.polygon([(cx + 20, cy), (cx + 34, cy - 10), (cx + 56, cy - 10), (cx + 62, cy)], fill=(220, 40, 40))
+    dr.ellipse([cx + 10, cy + 6, cx + 22, cy + 18], fill=(20, 20, 20))
+    dr.ellipse([cx + 58, cy + 6, cx + 70, cy + 18], fill=(20, 20, 20))
+    # chequered flag
+    fx = x + w - 30
+    dr.rectangle([fx, y + 20, fx + 2, y + 44], fill=(200, 200, 200))
+    for r in range(2):
+        for c in range(2):
+            dr.rectangle([fx + 2 + c * 7, y + 20 + r * 7, fx + 9 + c * 7, y + 27 + r * 7],
+                         fill=(255, 255, 255) if (r + c) % 2 == 0 else (20, 20, 20))
+
+
+SCENES = [scene_ukraine, scene_forthood, scene_gambia, scene_mine, scene_gaza,
+          scene_plane, scene_doha, scene_rally, scene_nigeria, scene_chelsea,
+          scene_f1, scene_iran, scene_riyadh]
 
 # ------------------------------------------------------------------- layout
 M = 16
@@ -574,9 +612,9 @@ CONTINENTS = [
     # Australia
     [(113, -22), (125, -15), (135, -12), (145, -15), (150, -22), (150, -30), (145, -38), (135, -35), (125, -32), (115, -32)],
 ]
-PINS = [(-16, 13), (-97.7, 31.1), (32, 49), (62, 29), (34.5, 31.5), (77, 28),
-        (51.5, 25.3), (-69.5, 9.5), (151, -33.8), (-0.13, 51.5), (23.7, 37.98),
-        (56.5, 26.5), (166.9, -0.52)]
+PINS = [(32, 49), (-97.7, 31.1), (-16, 13), (62, 29), (34.5, 31.5), (77, 28),
+        (51.5, 25.3), (-69.5, 9.5), (9, 10), (-0.13, 51.5), (54.4, 24.4),
+        (56.5, 26.5), (46.7, 24.6)]
 
 
 def draw_map_panel(x, y, w, h):
